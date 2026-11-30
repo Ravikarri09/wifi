@@ -1,0 +1,3 @@
+timestamp,run,label,server,protocol,direction,streams,duration_s,ssid,bssid,channel,band,radio_type,signal_pct,rssi_dbm,rssi_source,link_rx_mbps,link_tx_mbps,throughput_mbps,sender_mbps,interval_min_mbps,interval_max_mbps,retransmits,jitter_ms,lost_packets,total_packets,lost_pct,error
+2026-11-30T20:19:25,1,,192.168.55.104,TCP,upload,1,10,GPONWIFI_1610,9c:65:ee:5b:16:17,6,2.4 GHz,802.11n,80.0,-60.0,estimated_from_percent,144.4,144.4,21501.56,21502.42,16387.46,23191.77,,,,,,
+2026-11-30T20:19:40,2,,192.168.55.104,TCP,upload,1,10,GPONWIFI_1610,9c:65:ee:5b:16:17,6,2.4 GHz,802.11n,79.0,-60.5,estimated_from_percent,144.4,144.4,20680.23,20685.55,17366.09,23876.77,,,,,,

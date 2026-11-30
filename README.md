@@ -93,3 +93,4 @@ python test_wifi_logger.py
 
 Checks the netsh, iw and iperf3 JSON parsers against sample text.
 "# wifi_throughput" 
+"# wifi" 
