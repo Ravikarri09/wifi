@@ -462,5 +462,5 @@ The tests check:
 
 ## 👤 Author
 
-**Amaresh**
-🌐 [amaresh.tech](https://amaresh.tech) · 💻 [github.com/Amareshkoti](https://github.com/Amareshkoti)
+**Ravi shankar**
+💻 [github.com/Ravikarri09](https://github.com/Amareshkoti)
